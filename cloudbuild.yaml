@@ -4,7 +4,7 @@ steps:
     args:
       - 'build'
       - '--build-arg'
-      - 'REACT_APP_API_URL=https://bank-backend-524103119199.northamerica-northeast1.run.app'
+      - 'REACT_APP_API_URL=https://bank-backend-524103119199.northamerica-northeast1.run.app/api/v1'
       - '-t'
       - 'northamerica-northeast1-docker.pkg.dev/gcp-class-14/vitur-repo/bank-frontend:$COMMIT_SHA'
       - '.'
